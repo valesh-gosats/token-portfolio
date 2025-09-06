@@ -1,0 +1,52 @@
+/* Error Banner */
+.error-banner {
+  background-color: rgba(127, 29, 29, 0.2);
+  border: 1px solid #991b1b;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.error-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.error-message-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.error-icon {
+  width: 20px;
+  height: 20px;
+  color: #f87171;
+  flex-shrink: 0;
+}
+
+.error-text {
+  color: #f87171;
+  font-size: 14px;
+  margin: 0;
+}
+
+.dismiss-button {
+  background: none;
+  border: none;
+  color: #f87171;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 0.2s;
+}
+
+.dismiss-button:hover {
+  color: #fca5a5;
+}
+
+.dismiss-icon {
+  width: 16px;
+  height: 16px;
+}

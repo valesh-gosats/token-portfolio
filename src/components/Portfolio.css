@@ -1,0 +1,175 @@
+/* Portfolio Container */
+.portfolio-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: #27272a;
+  padding: 24px;
+  margin: 28px;
+  border-radius: 12px;
+}
+
+/* Portfolio Total Card */
+.portfolio-total-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.portfolio-total-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #9ca3af;
+  margin: 0 0 8px 0;
+}
+
+.portfolio-total-amount {
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+  margin: 0 0 16px 0;
+  line-height: 1;
+}
+
+.portfolio-last-updated {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Portfolio Chart Card */
+.portfolio-chart-card {
+  width: 50%;
+}
+
+.portfolio-chart-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* Chart Container */
+.portfolio-chart-container {
+  width: 256px;
+  height: 256px;
+}
+
+/* Empty Chart Placeholder */
+.portfolio-empty-chart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.portfolio-empty-content {
+  text-align: center;
+  max-width: 200px;
+}
+
+.portfolio-empty-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+/* Legend */
+.portfolio-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.portfolio-legend-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.portfolio-legend-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.portfolio-legend-name {
+  font-size: 16px;
+  font-weight: 400;
+  flex: 1;
+}
+
+.portfolio-legend-percentage {
+  font-size: 16px;
+  font-weight: 400;
+  color: #9ca3af;
+  margin-left: 12px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+  .portfolio-chart-card {
+    width: 60%;
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio-container {
+    flex-direction: column;
+    gap: 24px;
+    padding: 16px;
+    margin: 16px;
+  }
+
+  .portfolio-chart-card {
+    width: 100%;
+  }
+
+  .portfolio-chart-content {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .portfolio-chart-container {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .portfolio-legend {
+    width: 100%;
+  }
+
+  .portfolio-legend-item {
+    justify-content: space-between;
+  }
+
+  .portfolio-total-amount {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-container {
+    padding: 12px;
+    margin: 12px;
+  }
+
+  .portfolio-chart-container {
+    max-width: 250px;
+    height: 250px;
+  }
+
+  .portfolio-total-amount {
+    font-size: 32px;
+  }
+
+  .portfolio-legend-name {
+    font-size: 14px;
+  }
+
+  .portfolio-legend-percentage {
+    font-size: 14px;
+  }
+}

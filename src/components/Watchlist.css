@@ -1,0 +1,397 @@
+/* Watchlist Container */
+.watchlist-container {
+  margin: 28px;
+}
+
+/* Header */
+.watchlist-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  /* padding: 24px; */
+}
+
+.watchlist-title-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.watchlist-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+}
+
+.watchlist-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.action-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.refresh-button {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: white;
+  display: flex;
+  flex-direction: row;
+}
+
+.refresh-button:hover {
+  background-color: #4b5563;
+}
+
+.refresh-icon-spinning {
+  animation: spin 1s linear infinite;
+  transform-origin: center center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Ensure smooth rotation for SVG icons */
+svg {
+  will-change: transform;
+}
+
+.add-button {
+  background-color: #a9e851;
+  color: black;
+}
+
+.add-button:hover {
+  background-color: #98d146;
+}
+
+/* Table */
+.desktop-table {
+  overflow-x: auto;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.watchlist-table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: collapse;
+}
+
+.table-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background-color: #27272a;
+}
+
+.table-header th {
+  padding: 16px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  color: #a1a1aa;
+}
+
+.table-row {
+  background-color: #212124;
+  transition: background-color 0.2s;
+}
+
+.table-row:hover {
+  background-color: rgba(55, 65, 81, 0.3);
+}
+
+.table-cell {
+  padding: 16px;
+  vertical-align: middle;
+}
+
+.token-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.token-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.token-details {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.token-details h3 {
+  font-weight: 500;
+  color: white;
+  margin: 0;
+}
+
+.token-details p {
+  font-size: 14px;
+  color: #a1a1aa;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.price-text {
+  font-weight: 500;
+  color: white;
+}
+
+.change-positive {
+  color: #a9e851;
+}
+
+.change-negative {
+  color: #ef4444;
+}
+
+.holdings-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.holdings-input {
+  width: 100px;
+  padding: 4px 8px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 4px;
+  color: white;
+  font-size: 14px;
+}
+
+.holdings-input:focus {
+  outline: none;
+  border-color: #a9e851;
+}
+
+.menu-button {
+  background: none;
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #a1a1aa;
+  transition: background-color 0.2s;
+}
+
+.menu-button:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Empty State */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 0;
+}
+
+.empty-icon {
+  width: 64px;
+  height: 64px;
+  background-color: #1f2937;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.empty-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  margin: 0 0 8px 0;
+}
+
+.empty-description {
+  color: #6b7280;
+  margin: 0 0 24px 0;
+}
+
+.empty-button {
+  background-color: #a9e851;
+  color: black;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.empty-button:hover {
+  background-color: #98d146;
+}
+
+/* Mobile Cards */
+.mobile-cards {
+  display: none;
+  padding: 16px;
+  gap: 16px;
+  flex-direction: column;
+}
+
+.mobile-card {
+  background-color: rgba(55, 65, 81, 0.2);
+  border-radius: 8px;
+  padding: 16px;
+  border: 1px solid #4b5563;
+}
+
+.mobile-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.mobile-card-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mobile-card-name {
+  font-weight: 500;
+  color: white;
+  margin: 0;
+}
+
+.mobile-card-symbol {
+  font-size: 12px;
+  color: #a1a1aa;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.mobile-card-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.mobile-card-price {
+  font-size: 14px;
+  color: #a1a1aa;
+  margin: 0 0 4px 0;
+}
+
+.mobile-card-change {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.mobile-card-holdings {
+  text-align: right;
+}
+
+.mobile-card-value {
+  color: #a1a1aa;
+  font-size: 14px;
+  margin: 0 0 4px 0;
+}
+
+.mobile-card-amount {
+  font-size: 16px;
+  font-weight: 500;
+  color: white;
+  margin: 0;
+}
+
+/* Pagination */
+.pagination-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  width: 100%;
+  min-width: 800px;
+}
+
+.pagination-info {
+  font-size: 14px;
+  color: #a1a1aa;
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pagination-button {
+  padding: 4px 12px;
+  background: none;
+  border: none;
+  border-radius: 4px;
+  color: #a1a1aa;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.pagination-button:hover {
+  color: white;
+}
+
+.pagination-button:disabled {
+  color: #52525b;
+  cursor: not-allowed;
+}
+
+.pagination-button.active {
+  background-color: #a9e851;
+  color: black;
+}
+
+.pagination-button.active:hover {
+  background-color: #98d146;
+}
+
+@media (max-width: 768px) {
+  .mobile-cards {
+    display: none;
+  }
+
+  .refresh-button span {
+    display: none;
+  }
+
+  .desktop-table {
+    overflow-x: auto;
+  }
+}
